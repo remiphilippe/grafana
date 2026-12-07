@@ -1,6 +1,6 @@
 module github.com/grafana/grafana
 
-go 1.26.6
+go 1.27.4
 
 // Direct requirements -- every entry needs an owner
 require (
@@ -68,7 +68,7 @@ require (
 	github.com/fullstorydev/grpchan v1.1.2 // @grafana/grafana-backend-group
 	github.com/gchaincl/sqlhooks v1.3.0 // @grafana/grafana-search-and-storage
 	github.com/getkin/kin-openapi v0.144.0 // @grafana/grafana-app-platform-squad
-	github.com/go-jose/go-jose/v4 v4.1.4 // @grafana/identity-access-team
+	github.com/go-jose/go-jose/v4 v4.1.9 // @grafana/identity-access-team
 	github.com/go-kit/log v0.2.1 //  @grafana/grafana-backend-group
 	github.com/go-ldap/ldap/v3 v3.4.4 // @grafana/identity-access-team
 	github.com/go-openapi/loads v0.24.0 // @grafana/alerting-backend
